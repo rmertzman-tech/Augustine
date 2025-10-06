@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Augustine: God and the Soul - Philosophy Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Garamond', 'Georgia', 'Times New Roman', serif;
+            line-height: 1.7;
+            color: #2c2c2c;
+            background: #f5f5f0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8b4513 0%, #d4a574 100%);
+            color: #fff;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            border-bottom: 5px solid #654321;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.4rem;
+            font-style: italic;
+            opacity: 0.95;
+        }
+
+        .subtitle {
+            margin-top: 0.75rem;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid #8b4513;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 1rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            margin: 0.25rem;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #8b4513;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        nav button:hover {
+            background: #f0e6d2;
+            transform: translateY(-2px);
+        }
+
+        nav button.active {
+            background: #8b4513;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            display: none;
+            background: #fff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.5s;
+            border-top: 5px solid #8b4513;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: #8b4513;
+            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+            font-weight: 400;
+            border-bottom: 3px solid #8b4513;
+            padding-bottom: 0.75rem;
+        }
+
+        h3 {
+            color: #654321;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.9rem;
+            font-weight: 400;
+        }
+
+        h4 {
+            color: #8b6914;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.4rem;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #f9f6f0 0%, #fff 100%);
+            border-left: 5px solid #8b4513;
+            padding: 2rem;
+            margin: 2rem 0;
+            font-style: italic;
+            font-size: 1.2rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .quote-box::before {
+            content: '"';
+            font-size: 4rem;
+            color: #d4a574;
+            position: absolute;
+            top: -0.5rem;
+            left: 1rem;
+            opacity: 0.3;
+        }
+
+        .quote-box cite {
+            display: block;
+            margin-top: 1rem;
+            font-style: normal;
+            color: #8b4513;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .concept-box {
+            background: #fef9f0;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            border-left: 5px solid #8b4513;
+        }
+
+        .concept-box h4 {
+            margin-top: 0;
+            color: #8b4513;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0 2rem 3rem;
+            margin: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #8b4513, #d4a574);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.5rem;
+            top: 0.5rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #8b4513;
+            border: 4px solid #fff;
+            box-shadow: 0 0 0 3px #8b4513;
+        }
+
+        .key-insight {
+            background: linear-gradient(135deg, #fff8e1 0%, #ffe4b5 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border-top: 4px solid #8b4513;
+            box-shadow: 0 4px 12px rgba(139, 69, 19, 0.1);
+        }
+
+        .key-insight h3 {
+            margin-top: 0;
+            color: #654321;
+        }
+
+        .problem-box {
+            background: #ffe4e1;
+            border-left: 5px solid #dc143c;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .solution-box {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: #fefefe;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-top: 3px solid #8b4513;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #8b4513;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.75rem 0;
+        }
+
+        strong {
+            color: #654321;
+            font-weight: 700;
+        }
+
+        .practice-exercise {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border: 2px solid #d4a574;
+        }
+
+        .practice-exercise h4 {
+            margin-top: 0;
+            color: #8b4513;
+        }
+
+        .interactive-quiz {
+            background: #fefefe;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 3px solid #8b4513;
+        }
+
+        .quiz-question {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: #f9f6f0;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .quiz-question p {
+            font-weight: 600;
+            color: #654321;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-option {
+            display: block;
+            padding: 0.75rem 1rem;
+            margin: 0.5rem 0;
+            background: #fff;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .quiz-option:hover {
+            background: #f0e6d2;
+            border-color: #8b4513;
+        }
+
+        .quiz-option.correct {
+            background: #d4edda;
+            border-color: #4caf50;
+        }
+
+        .quiz-option.incorrect {
+            background: #f8d7da;
+            border-color: #dc143c;
+        }
+
+        button.btn {
+            background: #8b4513;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s;
+            margin: 0.5rem;
+            font-weight: 600;
+        }
+
+        button.btn:hover {
+            background: #654321;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(139, 69, 19, 0.3);
+        }
+
+        footer {
+            background: #3e2723;
+            color: #d4a574;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 5px solid #8b4513;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .phases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .phase-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 5px solid #8b4513;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .context-banner {
+            background: linear-gradient(135deg, #3e2723 0%, #5d4037 100%);
+            color: #d4a574;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 3px solid #8b4513;
+        }
+
+        .context-banner h3 {
+            color: #d4a574;
+            margin-top: 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav button {
+                width: 100%;
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .emphasis {
+            background: #fff3cd;
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .latin {
+            font-style: italic;
+            color: #8b4513;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Augustine: God and the Soul</h1>
+        <p>Faith Seeking Understanding</p>
+        <div class="subtitle">Based on Norman Melchert's "The Great Conversation" | 354-430 CE</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><button class="nav-btn active" data-section="overview">Overview</button></li>
+            <li><button class="nav-btn" data-section="journey">Intellectual Journey</button></li>
+            <li><button class="nav-btn" data-section="god">God & Creation</button></li>
+            <li><button class="nav-btn" data-section="evil">Evil & Free Will</button></li>
+            <li><button class="nav-btn" data-section="knowledge">Knowledge & Soul</button></li>
+            <li><button class="nav-btn" data-section="legacy">Legacy & Practice</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="section active">
+            <h2>Augustine of Hippo: Architect of Christian Philosophy</h2>
+
+            <div class="quote-box">
+                You have made us for yourself, and our heart is restless until it rests in you.
+                <cite>— Confessions, Book I</cite>
+            </div>
+
+            <div class="context-banner">
+                <h3>Historical Context: Late Antiquity</h3>
+                <p><strong>Born:</strong> 354 CE in Thagaste, North Africa (modern Algeria)</p>
+                <p><strong>Died:</strong> 430 CE in Hippo Regius as Roman Empire collapsed</p>
+                <p><strong>Context:</strong> Christianity transitioning from persecuted sect to imperial religion; classical philosophy meeting Biblical faith; barbarian invasions threatening Roman civilization</p>
+                <p style="margin-top: 1rem;"><strong>Augustine's Achievement:</strong> Synthesized Neoplatonism with Christianity, creating philosophical framework that dominated Western thought for over 1,000 years</p>
+            </div>
+
+            <h3>Why Augustine Matters</h3>
+
+            <div class="comparison-grid">
+                <div class="card">
+                    <h4>Philosophical Contributions</h4>
+                    <ul>
+                        <li><strong>Anticipates Descartes:</strong> "If I am deceived, I exist" (1200 years before Cogito)</li>
+                        <li><strong>Philosophy of Time:</strong> Phenomenological analysis still studied today</li>
+                        <li><strong>Evil as Privation:</strong> Influential theodicy still debated</li>
+                        <li><strong>Introspection:</strong> Pioneered inward turn in Western philosophy</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Theological Impact</h4>
+                    <ul>
+                        <li><strong>Catholic Theology:</strong> Through Aquinas and councils</li>
+                        <li><strong>Protestant Reformation:</strong> Luther and Calvin emphasized his grace doctrine</li>
+                        <li><strong>Monastic Life:</strong> Influenced Benedictine Rule</li>
+                        <li><strong>Christian Platonism:</strong> Standard synthesis for millennium</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Literary Achievement</h4>
+                    <ul>
+                        <li><strong><em>Confessions</em> (397-400):</strong> First autobiography; psychological depth unprecedented</li>
+                        <li><strong><em>City of God</em> (413-426):</strong> Christian philosophy of history; 22 books</li>
+                        <li><strong>113 books total:</strong> Letters, sermons, treatises</li>
+                        <li><strong>Literary innovation:</strong> Prayer as philosophical form</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="key-insight">
+                <h3>Augustine's Central Project</h3>
+                <p><strong class="latin">Fides quaerens intellectum</strong> — "Faith seeking understanding"</p>
+                <p style="margin-top: 1rem;">Augustine doesn't see faith and reason as opposed. Rather:</p>
+                <ul>
+                    <li><strong class="latin">"Credo ut intelligam"</strong> — "I believe in order to understand"</li>
+                    <li>Faith provides framework within which reason operates</li>
+                    <li>Reason clarifies and deepens faith</li>
+                    <li>Philosophy serves theology, but remains genuine philosophy</li>
+                    <li>Authority (Scripture/Church) and reason work together</li>
+                </ul>
+            </div>
+
+            <h3>Augustine's Life at a Glance</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>354 CE: Birth in Thagaste</h4>
+                    <p>Christian mother (Monica), pagan father (Patricius); classical Roman education in rhetoric</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>373: Joins Manichees (age 19)</h4>
+                    <p>Dualistic sect promising rational knowledge; stayed 9 years but grew disillusioned</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>384: Moves to Milan</h4>
+                    <p>Becomes professor of rhetoric; hears Bishop Ambrose preach; discovers Neoplatonism</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>386: Garden Conversion (age 32)</h4>
+                    <p>Hears child's voice "Take up and read"; opens Romans 13:13-14; moral/volitional transformation</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>387: Baptism by Ambrose</h4>
+                    <p>Retreats to Cassiciacum for philosophical community; mother Monica dies same year</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>391: Ordained priest; 395: Bishop of Hippo</h4>
+                    <p>Serves North African church; writes prolifically; combats heresies</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>397-400: Writes <em>Confessions</em></h4>
+                    <p>Autobiography as philosophical-theological meditation; unprecedented introspection</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>410: Rome Sacked by Visigoths</h4>
+                    <p>Blamed on Christianity; Augustine responds with <em>City of God</em></p>
+                </div>
+                <div class="timeline-item">
+                    <h4>430: Dies as Vandals Besiege Hippo</h4>
+                    <p>Roman North Africa collapsing; Augustine's thought survives Empire's fall</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Section -->
+        <section id="journey" class="section">
+            <h2>Augustine's Intellectual and Spiritual Journey</h2>
+
+            <div class="quote-box">
+                I was seeking the origin of evil, but I was seeking it in an evil way, and I did not see the evil in my very search.
+                <cite>— Confessions, Book VII</cite>
+            </div>
+
+            <h3>Phase 1: The Manichean Years (373-382, ages 19-28)</h3>
+
+            <div class="phase-card">
+                <h4>What Manichaeism Taught</h4>
+                <ul>
+                    <li><strong>Cosmic Dualism:</strong> Two eternal principles—Good (spirit/light) and Evil (matter/darkness) locked in cosmic battle</li>
+                    <li><strong>No Free Will:</strong> Humans are battlegrounds; not responsible for evil</li>
+                    <li><strong>Material Evil:</strong> Body is prison; matter inherently evil</li>
+                    <li><strong>Gnosticism:</strong> Secret knowledge (gnosis) saves; Jesus was purely spiritual appearance</li>
+                    <li><strong>Old Testament Rejected:</strong> God of OT is evil creator; NT corrupted</li>
+                </ul>
+            </div>
+
+            <div class="problem-box">
+                <h4>Why Augustine Joined</h4>
+                <ul>
+                    <li>Explained evil without blaming God (two equal powers)</li>
+                    <li>Promised rational knowledge rather than blind faith</li>
+                    <li>Dismissed problematic OT passages (violence, anthropomorphism)</li>
+                    <li>Intellectual respectability—claimed to be scientific</li>
+                    <li>No moral responsibility—evil comes from matter, not will</li>
+                </ul>
+            </div>
+
+            <div class="solution-box">
+                <h4>Why Augustine Left</h4>
+                <ul>
+                    <li>Manichean leaders couldn't answer his philosophical questions</li>
+                    <li>Their astronomy was demonstrably false (vs. Greek science)</li>
+                    <li>Promised "knowledge" never materialized—still required faith</li>
+                    <li>Dualism philosophically problematic (two infinites? how do they interact?)</li>
+                    <li>Met Bishop Faustus, supposed expert—disappointed by his ignorance</li>
+                </ul>
+            </div>
+
+            <h3>Phase 2: Academic Skepticism (382-384)</h3>
+
+            <div class="concept-box">
+                <h4>Skeptical Doubt</h4>
+                <p>After Manichaean disappointment, Augustine briefly adopted Academic Skepticism (from Plato's later Academy):</p>
+                <ul>
+                    <li>Certain knowledge impossible</li>
+                    <li>Act on probability, not certainty</li>
+                    <li>Suspend judgment on metaphysical questions</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>But:</strong> Augustine's thirst for truth prevented settling into permanent skepticism. Doubt was transitional, not final state.</p>
+            </div>
+
+            <h3>Phase 3: Neoplatonic Illumination (384-386)</h3>
+
+            <div class="key-insight">
+                <h4>The Transformative Discovery</h4>
+                <p>In Milan, Augustine read "the books of the Platonists" (likely Plotinus and Porphyry translated by Marius Victorinus). This reading revolutionized his thinking:</p>
+                
+                <h4>What Neoplatonism Taught Him:</h4>
+                <ol>
+                    <li><strong>God as Immaterial Being:</strong> Ultimate reality is spiritual, not material—solved his materialist assumptions</li>
+                    <li><strong>Hierarchy of Being:</strong> God (highest) → Souls → Material World (lowest)—everything that exists is good in proportion to its being</li>
+                    <li><strong>Evil as Privation:</strong> Evil is not a substance but absence/corruption of good—like blindness is absence of sight</li>
+                    <li><strong>Inward Turn:</strong> Truth found by looking within, not just outward at material world</li>
+                    <li><strong>Incorporeal Reality:</strong> Mind/soul can grasp eternal, immaterial truths (mathematics, moral principles)</li>
+                </ol>
+
+                <p style="margin-top: 1rem;"><strong>Impact:</strong> Neoplatonism provided intellectual framework for Christian faith. Augustine could now conceive of immaterial God, spiritual soul, and evil as privation rather than substance.</p>
+            </div>
+
+            <h3>Phase 4: The Garden Conversion (386 CE)</h3>
+
+            <div class="concept-box">
+                <h4>The Famous Scene (Confessions Book VIII)</h4>
+                <p><strong>Context:</strong> Intellectual conversion already accomplished through Neoplatonism. But will remained divided—couldn't commit morally.</p>
+                
+                <p style="margin-top: 1rem;"><strong>The Experience:</strong></p>
+                <ol>
+                    <li>In garden, weeping over divided will</li>
+                    <li>Hears child's voice chanting: <em>"Tolle lege, tolle lege"</em> ("Take up and read")</li>
+                    <li>Opens Paul's epistles randomly: Romans 13:13-14</li>
+                    <li>"Not in reveling and drunkenness, not in debauchery and licentiousness, not in quarreling and jealousy. But put on the Lord Jesus Christ, and make no provision for the flesh, to gratify its desires."</li>
+                    <li>Instant moral transformation: will unified, oriented toward God</li>
+                </ol>
+
+                <p style="margin-top: 1rem;"><strong>Significance:</strong> This was <em>moral</em> and <em>volitional</em> conversion, not intellectual. Mind already persuaded; will needed grace to turn from sin.</p>
+            </div>
+
+            <div class="problem-box">
+                <h4>The Divided Will Problem</h4>
+                <p>Before conversion, Augustine experienced will divided against itself:</p>
+                <ul>
+                    <li>Famous: "Grant me chastity and continence, but not yet!"</li>
+                    <li>Wanted to want God, but also wanted sinful pleasures</li>
+                    <li>Will pulling in opposite directions simultaneously</li>
+                    <li>Couldn't will himself to will differently</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Solution:</strong> Only divine grace could heal divided will. Human will enslaved to sin; needs God's liberating grace.</p>
+            </div>
+
+            <h3>What Each Phase Contributed</h3>
+
+            <div class="comparison-grid">
+                <div class="card">
+                    <h4>From Manichaeism</h4>
+                    <p><strong>Problem Identified:</strong> How to explain evil without blaming God?</p>
+                    <p><strong>Lesson:</strong> Dualism fails; materialism inadequate</p>
+                </div>
+
+                <div class="card">
+                    <h4>From Skepticism</h4>
+                    <p><strong>Problem Identified:</strong> Can we know anything with certainty?</p>
+                    <p><strong>Lesson:</strong> Total skepticism self-refuting; indubitables exist</p>
+                </div>
+
+                <div class="card">
+                    <h4>From Neoplatonism</h4>
+                    <p><strong>Solution Provided:</strong> Immaterial God; evil as privation; inward turn</p>
+                    <p><strong>Framework:</strong> Philosophical structure for Christian faith</p>
+                </div>
+
+                <div class="card">
+                    <h4>From Christianity</h4>
+                    <p><strong>Completion:</strong> Grace, incarnation, redemption</p>
+                    <p><strong>Personal:</strong> Moral transformation; unified will; peace</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- God Section -->
+        <section id="god" class="section">
+            <h2>God, Creation, and Time</h2>
+
+            <div class="quote-box">
+                What, then, is time? If no one asks me, I know; if I want to explain it to someone who asks, I do not know.
+                <cite>— Confessions, Book XI</cite>
+            </div>
+
+            <h3>The Nature of God</h3>
+
+            <div class="concept-box">
+                <h4>God as Being Itself</h4>
+                <p>Augustine adopts Neoplatonic conception of God:</p>
+                <ul>
+                    <li><strong>Not a being among beings</strong> but Being per se—that which IS</li>
+                    <li><strong>Eternal:</strong> Outside time, not everlasting within time</li>
+                    <li><strong>Immutable:</strong> Unchanging, perfect, complete</li>
+                    <li><strong>Incorporeal:</strong> Pure spirit, no body or materiality</li>
+                    <li><strong>Self-sufficient:</strong> Needs nothing; source of all else</li>
+                    <li><strong>Omnipotent, Omniscient, Omnibenevolent</strong></li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Biblical Connection:</strong> God's self-revelation to Moses: "I AM WHO I AM" (Exodus 3:14)—God as pure being</p>
+            </div>
+
+            <div class="concept-box">
+                <h4>The Trinity</h4>
+                <p>One God in three persons: Father, Son (Word/Logos), Holy Spirit</p>
+                <p><strong>Psychological Analogy:</strong> Augustine compares Trinity to mind's structure:</p>
+                <ul>
+                    <li><strong>Memory</strong> (Father): Source, foundation, being</li>
+                    <li><strong>Understanding</strong> (Son): Knowledge, word, expression of being</li>
+                    <li><strong>Will</strong> (Holy Spirit): Love, volition, proceeding from first two</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Unity:</strong> Three functions of one mind, not three minds—illustrates how three persons can be one substance</p>
+                <p><strong>Mystery:</strong> Analogy helps but doesn't fully explain—Trinity remains mystery requiring faith</p>
+            </div>
+
+            <h3>Creation Ex Nihilo</h3>
+
+            <div class="concept-box">
+                <h4>Creation from Nothing</h4>
+                <p>Against both:</p>
+                <ul>
+                    <li><strong>Greek philosophy:</strong> Eternal matter shaped by Demiurge</li>
+                    <li><strong>Manichaeism:</strong> Evil matter existing independently</li>
+                </ul>
+                <p><strong>Augustine's view:</strong> God created everything—including matter—from absolute nothing</p>
+                <ul>
+                    <li>No pre-existing material</li>
+                    <li>Creation by divine will alone</li>
+                    <li>Everything created is good (including matter)</li>
+                    <li>God transcendent yet intimately present</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h4>Hierarchy of Being</h4>
+                <p>All created things arranged by degree of being/goodness:</p>
+                <ol>
+                    <li><strong>God:</strong> Infinite being, perfect goodness</li>
+                    <li><strong>Angels/Souls:</strong> Rational, immortal spirits</li>
+                    <li><strong>Animals:</strong> Living, sensing, mortal</li>
+                    <li><strong>Plants:</strong> Living but not sensing</li>
+                    <li><strong>Inanimate Matter:</strong> Exists but doesn't live</li>
+                </ol>
+                <p style="margin-top: 1rem;"><strong>Key principle:</strong> Everything that exists is good insofar as it exists. Evil is corruption/privation, not substance.</p>
+            </div>
+
+            <h3>The Problem of Time</h3>
+
+            <div class="key-insight">
+                <h4>Augustine's Phenomenological Analysis (Confessions Book XI)</h4>
+                
+                <p><strong>The Puzzle:</strong></p>
+                <ul>
+                    <li>Past no longer exists</li>
+                    <li>Future doesn't exist yet</li>
+                    <li>Present has no duration (instant between past and future)</li>
+                    <li>Yet we measure time and talk meaningfully about it—how?</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Objection Addressed:</strong> "What was God doing before He created the world?"</p>
+                <p><strong>Augustine's response:</strong> The question is meaningless—time itself is created. No "before" creation because "before" is temporal concept.</p>
+
+                <p style="margin-top: 1rem;"><strong>Solution: Time as Mental Extension</strong> (<span class="latin">distentio animi</span>)</p>
+                <ul>
+                    <li>Time exists in the mind's "stretching":</li>
+                    <li><strong>Memory:</strong> Past exists as present memory</li>
+                    <li><strong>Attention:</strong> Present exists as immediate awareness</li>
+                    <li><strong>Expectation:</strong> Future exists as present anticipation</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Example:</strong> Reciting a psalm:</p>
+                <ul>
+                    <li>Before: Entire psalm in expectation</li>
+                    <li>During: Part in memory, part in attention, part in expectation</li>
+                    <li>After: Entire psalm in memory</li>
+                    <li>Time measured by mind's activity, not external motion</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Philosophical Significance:</strong> Anticipates phenomenological approaches by 1,500 years (Husserl, Heidegger). Time as subjective experience, not just objective measurement.</p>
+            </div>
+
+            <div class="concept-box">
+                <h4>God's Eternity vs. Time</h4>
+                <ul>
+                    <li><strong>Eternity:</strong> God's mode of existence—timeless, not everlasting</li>
+                    <li><strong>Time:</strong> Created beings' mode of existence—succession, change, duration</li>
+                    <li><strong>God sees all time simultaneously</strong> in eternal present—no past/future for God</li>
+                    <li>Like seeing entire parade at once from above vs. watching it pass from street level</li>
+                </ul>
+            </div>
+
+            <h3>God's Relationship to Creation</h3>
+
+            <div class="concept-box">
+                <h4>Transcendence and Immanence</h4>
+                <p>God is both:</p>
+                <ul>
+                    <li><strong>Transcendent:</strong> Wholly other, beyond creation, independent</li>
+                    <li><strong>Immanent:</strong> Intimately present to all creation</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Famous paradox:</strong> God is <span class="latin">"interior intimo meo et superior summo meo"</span> — "more inward than my innermost self and higher than my highest"</p>
+                <p>God closer to me than I am to myself, yet infinitely beyond me.</p>
+            </div>
+        </section>
+
+        <!-- Evil Section -->
+        <section id="evil" class="section">
+            <h2>The Problem of Evil and Free Will</h2>
+
+            <div class="quote-box">
+                I inquired what wickedness was, and I did not find a substance but a perversity of will twisted away from the highest substance, You O God, toward lower things.
+                <cite>— Confessions, Book VII</cite>
+            </div>
+
+            <h3>The Fundamental Problem</h3>
+
+            <div class="problem-box">
+                <h4>The Theodicy Challenge</h4>
+                <p><strong>Three propositions that seem incompatible:</strong></p>
+                <ol>
+                    <li>God is omnipotent (all-powerful)</li>
+                    <li>God is perfectly good</li>
+                    <li>Evil exists</li>
+                </ol>
+                <p style="margin-top: 1rem;"><strong>The problem:</strong> If God is all-powerful and perfectly good, why does evil exist? Why doesn't He eliminate it?</p>
+                <p>This drove Augustine to Manichaeism initially (two powers explain evil). Must explain evil without denying God's power or goodness.</p>
+            </div>
+
+            <h3>Evil as Privation</h3>
+
+            <div class="solution-box">
+                <h4>Augustine's Solution: Evil is Not a Substance</h4>
+                
+                <p><strong>Core insight from Neoplatonism:</strong> Evil is not a positive reality but privation—absence or corruption of good</p>
+
+                <p style="margin-top: 1rem;"><strong>Analogies:</strong></p>
+                <ul>
+                    <li><strong>Blindness</strong> is absence of sight (not a substance)</li>
+                    <li><strong>Deafness</strong> is absence of hearing</li>
+                    <li><strong>Disease</strong> is corruption of health</li>
+                    <li><strong>Wickedness</strong> is absence/corruption of moral goodness</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Implications:</strong></p>
+                <ul>
+                    <li>God didn't create evil (nothing to create—it's absence)</li>
+                    <li>Everything God created is good (insofar as it exists)</li>
+                    <li>Evil is parasitic on good (corruption requires something to corrupt)</li>
+                    <li>Evil has no independent existence—depends on good</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h4>Degrees of Good</h4>
+                <p>Created things have different degrees of goodness based on their being:</p>
+                <ul>
+                    <li>Angels possess more being than humans (higher on hierarchy)</li>
+                    <li>Humans possess more being than animals</li>
+                    <li>Animals possess more being than plants</li>
+                    <li>Plants possess more being than rocks</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Point:</strong> Lower goods aren't evil—they're just less good. Evil occurs when corruption damages any level.</p>
+            </div>
+
+            <h3>Moral Evil: The Role of Free Will</h3>
+
+            <div class="key-insight">
+                <h4>Why Free Will?</h4>
+                
+                <p><strong>The dilemma:</strong> If God foresaw humans would sin, why create them with free will?</p>
+
+                <p style="margin-top: 1rem;"><strong>Augustine's answer:</strong></p>
+                <ul>
+                    <li><strong>Free will is great good</strong>—necessary for love, virtue, moral agency</li>
+                    <li>Without freedom, humans would be robots or animals—incapable of genuine virtue</li>
+                    <li>Love requires free choice—can't force someone to love</li>
+                    <li>Moral goodness impossible without capacity to choose evil</li>
+                    <li>A universe with free beings who sometimes sin is better than universe with no free beings</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Original Sin:</strong></p>
+                <ul>
+                    <li>Adam's free choice to turn from God (pride, self-assertion)</li>
+                    <li>Inherited by all humanity—corrupted nature passed on</li>
+                    <li>Will now enslaved to sin—can't not sin without grace</li>
+                    <li>Still responsible because original choice was free</li>
+                </ul>
+            </div>
+
+            <div class="problem-box">
+                <h4>The Paradox of Freedom and Grace</h4>
+                <p><strong>Tension in Augustine's thought (never fully resolved):</strong></p>
+                
+                <p><strong>On one hand:</strong></p>
+                <ul>
+                    <li>Humans are free and responsible for sin</li>
+                    <li>Adam freely chose to sin</li>
+                    <li>We experience ourselves as making choices</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>On the other hand:</strong></p>
+                <ul>
+                    <li>After Fall, will enslaved to sin—can't choose good without grace</li>
+                    <li>Grace is irresistible—God's choice, not ours</li>
+                    <li>Predestination: God elects some to salvation before birth</li>
+                    <li>Can't earn salvation—entirely gift of grace</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>The problem:</strong> How can we be responsible if grace determines salvation? How can will be both free and enslaved?</p>
+                <p><strong>Augustine's attempt:</strong> Freedom isn't doing whatever you want, but freely choosing the good. Sin enslaves; grace liberates to choose good freely. But critics remain unsatisfied.</p>
+            </div>
+
+            <h3>Natural Evil</h3>
+
+            <div class="concept-box">
+                <h4>Suffering, Disease, Death</h4>
+                <p><strong>Problem:</strong> Natural disasters, disease, animal suffering—not caused by human free will. Why does God permit these?</p>
+
+                <p style="margin-top: 1rem;"><strong>Augustine's responses:</strong></p>
+                <ol>
+                    <li><strong>Cosmic Perspective:</strong> What seems evil from limited viewpoint fits into God's providential plan
+                        <ul>
+                            <li>Like ugly patch in beautiful tapestry—necessary for overall beauty</li>
+                            <li>We see moment; God sees eternity</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pedagogical Value:</strong> Suffering disciplines, teaches, develops character
+                        <ul>
+                            <li>Trials strengthen virtue</li>
+                            <li>Hardship reveals what we truly value</li>
+                        </ul>
+                    </li>
+                    <li><strong>Consequence of Fall:</strong> Nature itself corrupted by sin
+                        <ul>
+                            <li>Original harmony disrupted</li>
+                            <li>Death entered world through sin</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <p style="margin-top: 1rem;"><strong>Limitation:</strong> Augustine acknowledges some natural evils remain mysterious—faith required to trust God's goodness despite appearances.</p>
+            </div>
+
+            <h3>The Pelagian Controversy</h3>
+
+            <div class="concept-box">
+                <h4>Augustine vs. Pelagius</h4>
+                
+                <p><strong>Pelagius taught:</strong></p>
+                <ul>
+                    <li>Humans can choose good through own effort</li>
+                    <li>Grace helps but isn't necessary for salvation</li>
+                    <li>Original sin affects example, not nature</li>
+                    <li>Moral responsibility requires ability to choose good</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Augustine argued:</strong></p>
+                <ul>
+                    <li>Without grace, humans inevitably sin (enslaved will)</li>
+                    <li>Original sin corrupted human nature itself</li>
+                    <li>Salvation entirely by grace—unmerited gift</li>
+                    <li>God predestines elect to salvation</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Church sided with Augustine</strong> (Council of Carthage 418), though debates continue today.</p>
+            </div>
+        </section>
+
+        <!-- Knowledge Section -->
+        <section id="knowledge" class="section">
+            <h2>Knowledge, Soul, and the Inward Turn</h2>
+
+            <div class="quote-box">
+                Do not go outward; return within yourself. In the inward man dwells truth.
+                <cite>— On True Religion</cite>
+            </div>
+
+            <h3>Against Skepticism: The Certainty of Self-Knowledge</h3>
+
+            <div class="key-insight">
+                <h4>Augustine's Anticipation of the Cogito</h4>
+                
+                <p><strong>The Argument (Against Academic Skeptics):</strong></p>
+                <p><span class="latin">"Si fallor, sum"</span> — "If I am deceived, I exist"</p>
+
+                <p style="margin-top: 1rem;"><strong>Reasoning:</strong></p>
+                <ul>
+                    <li>To doubt, I must exist</li>
+                    <li>To be deceived, I must exist</li>
+                    <li>Cannot doubt my own doubting</li>
+                    <li>Cannot be deceived about my own consciousness</li>
+                    <li>Therefore: Self-existence is indubitab le</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Historical significance:</strong> Anticipates Descartes' <span class="latin">"Cogito ergo sum"</span> by 1,200 years!</p>
+
+                <p style="margin-top: 1rem;"><strong>Additional certainties:</strong></p>
+                <ul>
+                    <li>I know that I am alive</li>
+                    <li>I know that I understand</li>
+                    <li>I know mathematical truths (2+2=4)</li>
+                    <li>I know logical truths (law of non-contradiction)</li>
+                    <li>I know moral truths (wisdom is better than foolishness)</li>
+                </ul>
+            </div>
+
+            <h3>Divine Illumination Theory</h3>
+
+            <div class="concept-box">
+                <h4>The Problem: How Do We Know Eternal Truths?</h4>
+                
+                <p><strong>Question:</strong> Mathematical truths, logical principles, moral standards are eternal and unchanging. But we are temporal and changing. How can we grasp them?</p>
+
+                <p style="margin-top: 1rem;"><strong>Not from sense experience:</strong></p>
+                <ul>
+                    <li>Senses reveal only changing particulars</li>
+                    <li>Never encounter perfect circle, absolute equality, pure justice in material world</li>
+                    <li>Yet we know these ideals and judge particulars by them</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Not from abstraction alone:</strong></p>
+                <ul>
+                    <li>Can't get universals just from particulars</li>
+                    <li>We grasp universals directly, not through induction</li>
+                </ul>
+            </div>
+
+            <div class="solution-box">
+                <h4>Augustine's Solution: Divine Illumination</h4>
+                
+                <p><strong>God's eternal light illuminates the mind, enabling it to grasp eternal truths</strong></p>
+
+                <p style="margin-top: 1rem;"><strong>How it works:</strong></p>
+                <ul>
+                    <li>God's ideas are eternal standards (Forms in divine mind)</li>
+                    <li>God illuminates human mind so it can "see" these standards</li>
+                    <li>Like physical light enables eye to see objects, divine light enables mind to see truths</li>
+                    <li>Not mystical vision but normal rational activity enabled by God</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Analogy:</strong> Sun makes visible objects seeable; God makes intelligible truths knowable</p>
+
+                <p style="margin-top: 1rem;"><strong>Platonism Christianized:</strong></p>
+                <ul>
+                    <li>Plato: Forms exist independently in realm of Being</li>
+                    <li>Augustine: Forms are ideas in God's mind</li>
+                    <li>Plato: Recollection from previous existence</li>
+                    <li>Augustine: Illumination by God in this life</li>
+                </ul>
+            </div>
+
+            <h3>Hierarchy of Knowledge</h3>
+
+            <div class="concept-box">
+                <h4>Three Levels of Knowledge</h4>
+                
+                <ol>
+                    <li><strong>Sensory Knowledge (Scientia):</strong>
+                        <ul>
+                            <li>Knowledge of material, temporal things</li>
+                            <li>Through bodily senses</li>
+                            <li>Variable, uncertain, about particulars</li>
+                            <li>Useful for practical life but lowest form</li>
+                        </ul>
+                    </li>
+                    <li><strong>Rational Knowledge:</strong>
+                        <ul>
+                            <li>Mathematical, logical truths</li>
+                            <li>Universal, necessary, eternal</li>
+                            <li>Grasped by reason through illumination</li>
+                            <li>Certain knowledge about abstract relations</li>
+                        </ul>
+                    </li>
+                    <li><strong>Wisdom (Sapientia):</strong>
+                        <ul>
+                            <li>Knowledge of God and eternal things</li>
+                            <li>Highest form of knowledge</li>
+                            <li>Requires moral purification and grace</li>
+                            <li>Contemplation of divine reality</li>
+                            <li>Goal of human life</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <h3>The Soul and Introspection</h3>
+
+            <div class="key-insight">
+                <h4>The Inward Turn</h4>
+                
+                <p>Augustine inaugurates Western emphasis on interiority and self-examination:</p>
+
+                <p style="margin-top: 1rem;"><strong>Key Claims:</strong></p>
+                <ul>
+                    <li><strong>"Return within yourself"</strong> — truth found in interior consciousness</li>
+                    <li><strong>God more intimate to me than I am to myself</strong> — discovered through introspection</li>
+                    <li><strong>Self-knowledge is path to God-knowledge</strong> — examining soul reveals divine image</li>
+                    <li><strong>Mind knows itself immediately</strong> — direct self-awareness</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong><em>Confessions</em> as model:</strong> Unprecedented psychological depth in analyzing:</p>
+                <ul>
+                    <li>Memory (vast storehouse holding past)</li>
+                    <li>Desire (what do I really want? what should I want?)</li>
+                    <li>Will (why is it divided? how can grace heal it?)</li>
+                    <li>Emotion (joy, fear, shame analyzed minutely)</li>
+                    <li>Motivation (why do I do what I don't want to do?)</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h4>The Soul's Nature</h4>
+                <ul>
+                    <li><strong>Immortal:</strong> Survives bodily death</li>
+                    <li><strong>Rational:</strong> Capacity for thought, knowledge, wisdom</li>
+                    <li><strong>Volitional:</strong> Power of choice, love, desire</li>
+                    <li><strong>Image of God:</strong> Trinity reflected in memory/understanding/will</li>
+                    <li><strong>Created:</strong> Not eternal or divine, but made by God</li>
+                    <li><strong>Body's ruler:</strong> Soul animates and governs body (not prisoner of body)</li>
+                </ul>
+            </div>
+
+            <h3>The Restless Heart</h3>
+
+            <div class="quote-box">
+                Our heart is restless until it rests in you.
+                <cite>— Confessions, Book I (opening lines)</cite>
+            </div>
+
+            <div class="concept-box">
+                <h4>Human Desire and Ultimate Fulfillment</h4>
+                
+                <p><strong>Augustine's insight:</strong> All human desire ultimately oriented toward God, whether we recognize it or not</p>
+
+                <p style="margin-top: 1rem;"><strong>The argument:</strong></p>
+                <ul>
+                    <li>Humans desire happiness above all</li>
+                    <li>We seek it in various goods: pleasure, wealth, honor, knowledge, etc.</li>
+                    <li>But finite goods cannot satisfy infinite desire</li>
+                    <li>Each satisfaction leaves us wanting more</li>
+                    <li>Only infinite good (God) can fulfill infinite desire</li>
+                    <li>Restlessness is clue that we're made for God</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Implication:</strong> Even those who reject God are seeking Him unknowingly in whatever they pursue. All desire is ultimately desire for God.</p>
+            </div>
+
+            <h3>Two Cities, Two Loves</h3>
+
+            <div class="concept-box">
+                <h4>From <em>The City of God</em></h4>
+                
+                <p><strong>Two loves create two cities:</strong></p>
+
+                <p style="margin-top: 1rem;"><strong>City of God (Civitas Dei):</strong></p>
+                <ul>
+                    <li>Founded on love of God even to contempt of self</li>
+                    <li>Eternal, spiritual community</li>
+                    <li>Citizens oriented toward God and eternal goods</li>
+                    <li>Humility, charity, peace</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>City of Man (Earthly City):</strong></p>
+                <ul>
+                    <li>Founded on love of self even to contempt of God</li>
+                    <li>Temporal, oriented toward worldly goods</li>
+                    <li>Pride, domination, conflict</li>
+                    <li>Will ultimately perish</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Important:</strong> Not identical with Church vs. State (both cities intermixed until final judgment). Rather, two fundamental orientations of human will.</p>
+            </div>
+        </section>
+
+        <!-- Legacy Section -->
+        <section id="legacy" class="section">
+            <h2>Augustine's Legacy and Contemporary Relevance</h2>
+
+            <h3>Historical Influence</h3>
+
+            <div class="comparison-grid">
+                <div class="card">
+                    <h4>Medieval Philosophy</h4>
+                    <ul>
+                        <li>Dominant until 13th century Aristotelian revival</li>
+                        <li>Anselm's ontological argument Augustinian</li>
+                        <li>Bonaventure defends Augustine vs. Aquinas's Aristotle</li>
+                        <li>Illumination theory influential until empiricism</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Protestant Reformation</h4>
+                    <ul>
+                        <li>Luther: "I am Augustine's"—grace, predestination, faith</li>
+                        <li>Calvin: Systematic Augustinianism (total depravity, election)</li>
+                        <li>Jansenism: Catholic Augustinian rigorism</li>
+                        <li>Grace debates continue Catholic vs. Protestant</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Modern Philosophy</h4>
+                    <ul>
+                        <li>Descartes: Cogito argument from Augustine</li>
+                        <li>Pascal: Augustinian anthropology</li>
+                        <li>Kierkegaard: Subjectivity, anxiety, faith</li>
+                        <li>Husserl/Heidegger: Time phenomenology</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Contemporary Thought</h4>
+                    <ul>
+                        <li>Wittgenstein: Language and interiority</li>
+                        <li>Ricoeur: Hermeneutics of self</li>
+                        <li>Taylor: Sources of the Self</li>
+                        <li>Philosophy of time: Phenomenology</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Enduring Philosophical Problems</h3>
+
+            <div class="problem-box">
+                <h4>Critical Questions About Augustine</h4>
+                
+                <ol>
+                    <li><strong>Evil as privation:</strong> Does this adequately explain suffering's intensity? Doesn't it minimize evil's reality?</li>
+                    <li><strong>Free will vs. predestination:</strong> Can these be reconciled? If grace is irresistible, how are we free?</li>
+                    <li><strong>Divine foreknowledge:</strong> If God knows future infallibly, how is future genuinely open?</li>
+                    <li><strong>Theodicy:</strong> Does cosmic perspective justify individual suffering? What about innocent victims?</li>
+                    <li><strong>Pessimism about humanity:</strong> Is Augustine too negative about human nature and possibility?</li>
+                    <li><strong>Faith and reason:</strong> Does faith-based reasoning become circular? How can reason within faith critique faith?</li>
+                    <li><strong>Coercion:</strong> Late Augustine justified forcing heretics back to Church—"compel them to enter" (Luke 14:23)</li>
+                    <li><strong>Sex and body:</strong> Negative attitudes toward sexuality influenced Church for centuries—still debated</li>
+                </ol>
+            </div>
+
+            <h3>Contemporary Relevance</h3>
+
+            <div class="key-insight">
+                <h4>Why Read Augustine Today?</h4>
+                
+                <ol>
+                    <li><strong>Self-knowledge:</strong> Introspective method models examined life; psychological penetration unmatched
+                        <ul><li>Analyzes desire, will, memory with extraordinary depth</li></ul>
+                    </li>
+                    <li><strong>Human condition:</strong> Divided will, restless heart, search for meaning resonate existentially
+                        <ul><li>Secular readers find psychological truth even if rejecting theology</li></ul>
+                    </li>
+                    <li><strong>Philosophy of time:</strong> Analysis remains philosophically sophisticated
+                        <ul><li>Phenomenological insights anticipate 20th century</li></ul>
+                    </li>
+                    <li><strong>Problem of evil:</strong> Theodicy remains live issue; privation theory still influential
+                        <ul><li>Anyone wrestling with evil and God engages Augustine</li></ul>
+                    </li>
+                    <li><strong>Faith and reason:</strong> Model for relating religious commitment to philosophical inquiry
+                        <ul><li>Neither pure rationalism nor anti-intellectualism</li></ul>
+                    </li>
+                    <li><strong>Literary achievement:</strong> <em>Confessions</em> pioneered autobiography as genre
+                        <ul><li>Prayer as literary form; addressed to God throughout</li></ul>
+                    </li>
+                </ol>
+            </div>
+
+            <h3>Practice Exercises</h3>
+
+            <div class="practice-exercise">
+                <h4>Exercise 1: Analyzing Augustine's Cogito</h4>
+                <p><strong>Task:</strong> Compare Augustine's "Si fallor, sum" with Descartes' "Cogito ergo sum"</p>
+                <ol>
+                    <li>What do they have in common?</li>
+                    <li>What's different about their arguments and contexts?</li>
+                    <li>Is Augustine's version stronger or weaker than Descartes'? Why?</li>
+                    <li>Does the argument really refute skepticism, or just establish one certainty?</li>
+                </ol>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Exercise 2: The Problem of Evil</h4>
+                <p><strong>Scenario:</strong> A child dies of cancer. How would Augustine explain this?</p>
+                <ol>
+                    <li>Apply privation theory—what's being "deprived"?</li>
+                    <li>Consider free will argument—does it apply to natural evil?</li>
+                    <li>Evaluate cosmic perspective argument—does it comfort the grieving parent?</li>
+                    <li>Assess overall: Is Augustine's theodicy adequate for this case?</li>
+                </ol>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Exercise 3: Divided Will Examination</h4>
+                <p><strong>Personal reflection:</strong> Identify a situation where your will felt divided (like Augustine's "chastity, but not yet")</p>
+                <ol>
+                    <li>What did you want and not want simultaneously?</li>
+                    <li>How does Augustine's analysis illuminate your experience?</li>
+                    <li>Do you think grace is needed to heal divided will, or can reason/willpower suffice?</li>
+                    <li>What does this teach about human freedom and limitation?</li>
+                </ol>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Exercise 4: Time Phenomenology</h4>
+                <p><strong>Experiential investigation:</strong> Test Augustine's theory of time</p>
+                <ol>
+                    <li>Try to identify "the present moment"—how long is it?</li>
+                    <li>Recite a poem or sing a song—track memory/attention/expectation as Augustine describes</li>
+                    <li>Does time exist "in" consciousness or independently?</li>
+                    <li>Can you measure time without consciousness doing the measuring?</li>
+                </ol>
+            </div>
+
+            <div class="interactive-quiz">
+                <h3>Comprehension Quiz</h3>
+
+                <div class="quiz-question">
+                    <p><strong>1. What does "Si fallor, sum" mean?</strong></p>
+                    <div class="quiz-option" data-correct="true">If I am deceived, I exist</div>
+                    <div class="quiz-option" data-correct="false">If I think, therefore I am</div>
+                    <div class="quiz-option" data-correct="false">God exists because I can conceive of Him</div>
+                    <div class="quiz-option" data-correct="false">Evil is the absence of good</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>2. According to Augustine, what is evil?</strong></p>
+                    <div class="quiz-option" data-correct="false">An eternal substance equal to good</div>
+                    <div class="quiz-option" data-correct="true">Privation or absence of good</div>
+                    <div class="quiz-option" data-correct="false">Material reality (matter is evil)</div>
+                    <div class="quiz-option" data-correct="false">Necessary for free will to exist</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>3. Where does time exist according to Augustine?</strong></p>
+                    <div class="quiz-option" data-correct="false">In the external motion of objects</div>
+                    <div class="quiz-option" data-correct="false">In God's eternal present</div>
+                    <div class="quiz-option" data-correct="true">In the mind's extension (memory, attention, expectation)</div>
+                    <div class="quiz-option" data-correct="false">Time doesn't really exist—it's an illusion</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>4. What is divine illumination?</strong></p>
+                    <div class="quiz-option" data-correct="false">Mystical visions granted to saints</div>
+                    <div class="quiz-option" data-correct="true">God's light enabling mind to grasp eternal truths</div>
+                    <div class="quiz-option" data-correct="false">The Bible revealing all knowledge</div>
+                    <div class="quiz-option" data-correct="false">Natural reason without supernatural aid</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>5. What caused Augustine to leave Manichaeism?</strong></p>
+                    <div class="quiz-option" data-correct="false">His mother's prayers alone</div>
+                    <div class="quiz-option" data-correct="false">A mystical vision</div>
+                    <div class="quiz-option" data-correct="true">Intellectual dissatisfaction—their leaders couldn't answer his questions and their astronomy was false</div>
+                    <div class="quiz-option" data-correct="false">He was forced to leave by the Church</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>6. What does "fides quaerens intellectum" mean?</strong></p>
+                    <div class="quiz-option" data-correct="true">Faith seeking understanding</div>
+                    <div class="quiz-option" data-correct="false">I believe therefore I understand</div>
+                    <div class="quiz-option" data-correct="false">Understanding seeking faith</div>
+                    <div class="quiz-option" data-correct="false">Faith without reason is blind</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>7. What created time according to Augustine?</strong></p>
+                    <div class="quiz-option" data-correct="false">Time is eternal like God</div>
+                    <div class="quiz-option" data-correct="true">God created time along with creation</div>
+                    <div class="quiz-option" data-correct="false">Time emerged from cosmic chaos</div>
+                    <div class="quiz-option" data-correct="false">Human consciousness creates time</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>8. What is the "restless heart" according to Augustine?</strong></p>
+                    <div class="quiz-option" data-correct="false">Physical heart disease</div>
+                    <div class="quiz-option" data-correct="false">Anxiety disorder requiring medical treatment</div>
+                    <div class="quiz-option" data-correct="true">Human desire that finds rest only in God</div>
+                    <div class="quiz-option" data-correct="false">The pounding heart during conversion</div>
+                </div>
+
+                <button class="btn" onclick="checkAnswersAugustine()">Check Answers</button>
+                <button class="btn" onclick="resetQuizAugustine()">Reset Quiz</button>
+                <div id="quiz-results-augustine" style="margin-top: 1rem; font-weight: bold;"></div>
+            </div>
+
+            <div class="practice-exercise">
+                <h4>Discussion Questions</h4>
+                <ol>
+                    <li>Is Augustine's privation theory of evil convincing? Does it adequately explain the reality and intensity of suffering?</li>
+                    <li>Can free will and divine predestination be reconciled? Which should we prioritize?</li>
+                    <li>Does Augustine's emphasis on grace undermine moral responsibility?</li>
+                    <li>Is the inward turn toward self-knowledge valuable, or does it promote unhealthy introspection?</li>
+                    <li>Can someone embrace Augustine's psychological insights while rejecting his theology?</li>
+                    <li>How would Augustine respond to modern neuroscience's challenge to free will?</li>
+                    <li>Is Augustine's view of human nature too pessimistic?</li>
+                    <li>What aspects of Augustine's thought remain relevant today? What should be rejected?</li>
+                </ol>
+            </div>
+
+            <div class="key-insight">
+                <h3>Further Reading</h3>
+                
+                <p><strong>Primary Sources:</strong></p>
+                <ul>
+                    <li><strong><em>Confessions</em></strong> (397-400) — Autobiographical masterpiece; Books I, VIII, X, XI most important</li>
+                    <li><strong><em>City of God</em></strong> (413-426) — Christian philosophy of history; Books XIV, XIX key</li>
+                    <li><strong><em>On Free Choice of the Will</em></strong> — Evil and freedom</li>
+                    <li><strong><em>On the Trinity</em></strong> — Psychological analogy for Trinity</li>
+                    <li><strong><em>On Christian Doctrine</em></strong> — Biblical interpretation and rhetoric</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Secondary Sources:</strong></p>
+                <ul>
+                    <li>Peter Brown, <em>Augustine of Hippo</em> (biography)</li>
+                    <li>Garry Wills, <em>Saint Augustine's Confessions</em> (accessible introduction)</li>
+                    <li>Étienne Gilson, <em>The Christian Philosophy of Saint Augustine</em></li>
+                    <li>Charles Taylor, <em>Sources of the Self</em> (Augustine's influence on modern identity)</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Augustine of Hippo: God and the Soul</strong></p>
+        <p>Educational Resource Based on Norman Melchert's "The Great Conversation"</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">354-430 CE | Christian Philosophy | Faith and Reason</p>
+    </footer>
+
+    <script>
+        // Navigation
+        const navButtons = document.querySelectorAll('.nav-btn');
+        const sections = document.querySelectorAll('.section');
+
+        navButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetSection = button.dataset.section;
+                
+                navButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                sections.forEach(section => section.classList.remove('active'));
+                document.getElementById(targetSection).classList.add('active');
+                
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+
+        // Quiz functionality
+        const quizOptions = document.querySelectorAll('.quiz-option');
+        
+        quizOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                const question = this.closest('.quiz-question');
+                question.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('correct', 'incorrect');
+                });
+                
+                const isCorrect = this.dataset.correct === 'true';
+                this.classList.add(isCorrect ? 'correct' : 'incorrect');
+            });
+        });
+
+        function checkAnswersAugustine() {
+            let correct = 0;
+            let total = 0;
+            
+            document.querySelectorAll('.quiz-question').forEach(question => {
+                const selected = question.querySelector('.quiz-option.correct, .quiz-option.incorrect');
+                if (selected) {
+                    total++;
+                    if (selected.classList.contains('correct')) {
+                        correct++;
+                    }
+                }
+            });
+            
+            const results = document.getElementById('quiz-results-augustine');
+            if (total === 0) {
+                results.textContent = 'Please answer some questions first!';
+                results.style.color = '#dc143c';
+            } else {
+                const percentage = Math.round((correct / total) * 100);
+                results.textContent = `You got ${correct} out of ${total} correct (${percentage}%)`;
+                results.style.color = percentage >= 70 ? '#4caf50' : '#dc143c';
+            }
+        }
+
+        function resetQuizAugustine() {
+            document.querySelectorAll('.quiz-option').forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+            });
+            document.getElementById('quiz-results-augustine').textContent = '';
+        }
+    </script>
+</body>
+</html>
